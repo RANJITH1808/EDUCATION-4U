@@ -1,0 +1,301 @@
+<head>
+
+    <link rel="stylesheet" href="ranjith.css">
+    <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+  </head>
+  
+  <body>
+    <header>
+      <div class="logo"><a href="#">Education 4U</a></div>
+      <div class="menu">
+        <a href="#">
+          <ion-icon name="close" class="close"></ion-icon>
+        </a>
+  
+        <ul>
+          <li><a href="#" class="under">HOME</a></li>
+          <li><a href="#" class="under">ALL COURSES</a></li>
+          <li><a href="#" class="under">CONTACT US</a></li>
+          <li><a href="#" class="under">ABOUT US</a></li>
+        </ul>
+      </div>
+
+
+
+      <div class="heading">
+        <ul>
+          <li><a href="#" class="under">HOME</a></li>
+          <li><a href="#section2 class="under">ALL COURSES</a></li>
+          <li><a href="#footer" class="under">CONTACT US</a></li>
+          <li><a href="#footer" class="under">ABOUT US</a></li>
+        </ul>
+      </div>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+#myInput {
+  background-image: url('/css/searchicon.png');
+  background-position: 10px 12px;
+  background-repeat: no-repeat;
+  width: 100%;
+  font-size: 16px;
+  padding: 12px 20px 1px 40px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+}
+
+#myUL {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+#myUL li a {
+  border: 1px solid #ddd;
+  margin-top: -1px; /* Prevent double borders */
+  background-color: #f6f6f6;
+  padding: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  display: block
+}
+
+#myUL li a:hover:not(.header) {
+  background-color: #eee;
+}
+</style>
+</head>
+<body>
+
+<h2>My Phonebook</h2>
+
+<input type="text" id="myInput" onkeyup="myFunction()" placeholder="Search for universities.." title="Type in a name">
+
+<ul id="myUL">
+  <li><a href="#">CS</a></li>
+  <li><a href="#">EE</a></li>
+  <li><a href="#">ITy</a></li>
+  <li><a href="r.html">CSE</a></li>
+  <li><a href="#">ECE</a></li>
+  <li><a href="#">MECHANICAL</a></li>
+  <li><a href="#">IT</a></li>
+</ul>
+
+<script>
+function myFunction() {
+    var input, filter, ul, li, a, i, txtValue;
+    input = document.getElementById("myInput");
+    filter = input.value.toUpperCase();
+    ul = document.getElementById("myUL");
+    li = ul.getElementsByTagName("li");
+    for (i = 0; i < li.length; i++) {
+        a = li[i].getElementsByTagName("a")[0];
+        txtValue = a.textContent || a.innerText;
+        if (txtValue.toUpperCase().indexOf(filter) > -1) {
+            li[i].style.display = "";
+        } else {
+            li[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
+      <div class="heading1">
+        <ion-icon name="menu" class="ham"></ion-icon>
+      </div>
+    </header>
+    <section>
+      <div class="section">
+        <div class="section1">
+          <div class="img-slider">
+            <img src="https://the-hunt.net/wp-content/uploads/2021/05/ancient-2179091_1920-924x616.jpg" alt="" class="img">
+            <img src="https://th.bing.com/th/id/OIP.mm1TbGd8tfScb6hBKvSKGQHaFE?pid=ImgDet&rs=1" alt="" class="img">
+            <img src="https://i.pinimg.com/originals/27/d4/db/27d4db363d0ca26bd1d1bea4c7e55b7a.jpg" alt="" class="img">
+            </div>
+</div>
+  <div id="section2" class="section2">
+          <div class="container">
+            <div class="items">
+              <div class="img img1"><img src="https://i.pinimg.com/originals/9a/3b/1f/9a3b1fef0e232b7a6f1f19063d662661.jpg" alt=""></div>
+              <div class="name">Indian Institute of Technology Madras(IITM)</div>
+                <a href="https://www.iitm.ac.in">Indian Institute of Technology Madras(IITM)</a>
+              <div class="Location">Chennai,Tamil Nadu </div>
+              <div class="info">NIRF Ranking:1</div>
+            </div>
+ <div class="items">
+              <div class="img img2"><img src="https://th.bing.com/th/id/OIP.T2bz4RANqV4bVrSMRJeQ3AHaES?w=317&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian Institute of Science</div> 
+              <a href="https://iisc.ac.in">Indian Institute of Science</a>
+              <div class="Location">Banglore,Karnataka</div>
+              <div class="info">NIRF Ranking:2</div>
+            </div>
+            <div class="items">
+              <div class="img img3"><img src="https://th.bing.com/th/id/OIP.ILGl-JcZzGpVkx9nTdAu6gHaGJ?w=217&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian Institute of Technology Bombay(IITB)</div>
+              <a href="https://www.iitb.ac.in">Indian Institute of Technology Bombay</a>
+              <div class="Location">Bombay,Maharastra</div>
+              <div class="info">NIRF Ranking:3</div>
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://th.bing.com/th/id/OIP.0lNIKiXeFHD4pHPdFn6y9gHaFj?w=206&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian institute of technology Delhi(IITD) </div>
+              <a href="https://http://iitd.ac.in">Indian Institute of Technology Delhi</a>
+              <div class="Location">New Delhi</div>
+              <div class="info">NIRF Ranking:4 </div>
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://th.bing.com/th/id/OIP.9R9m2B2Q6t-6qIcQ4WOliwHaEz?w=287&h=186&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian Institute of Technology Kanpur(IITK)</div>
+               <a href="https://www.iitk.ac.in">Indian Institute of Technology Kanpur</a>
+              <div class="Location">Kanpur,Uttar Pradesh</div>
+              <div class="info">NIRF Ranking:5</div>
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://th.bing.com/th/id/OIP.4YHPpRMNa3TSXZBI70SwDgHaC-?w=333&h=140&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian Institute of Technology Kharagpur(IITK)</div>
+              <a href="http://www.iitkgp.ac.in">Indian Institute of Technology kharagpur</a>
+              <div class="Location">Kharagpur,West Bengal</div>
+              <div class="info">NIRF Ranking:6</div>
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://th.bing.com/th/id/OIP.GHQN_kRsC7qUSHq0eazxKQHaEv?w=265&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Indian Institute of Technology Roorkee </div>
+               <a href="https://www.iitr.ac.in"><Indian institute of Technology Roorkee</a>
+              <div class="Location">Roorkee,Uttarakhand</div>
+              <div class="info">NIRF Ranking:7</div>
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://images.yourstory.com/cs/wordpress/2015/03/yourstory_Chennai.jpg?fm=png&auto=format&ar=2:1&mode=crop&crop=face" alt=""></div>
+              <div class="name">Chennai Universities</div>
+              <div class="price"><li><a href="pra2.html">Anna University</a></li>
+                                 <li><a href="pra1.html">University of Madras</a></li>
+                                 <li><a href="pra3.html">SRM institute of science and technology</a></li>
+                                 <li><a href="pra4.html">VIT University</a></li>
+                                 <li><a href="pra5.html">Sathyabama university</a></li>
+                                 <li><a href="pra6.html">Hindustan University</a></li>
+                                 <li><a href="pra7.html">Saveetha Engineering college</a></li>
+                                <li> <a href="pra8.html">Veltech university</a></li>
+                                 <li><a href="pra9.html">Bharath univerity</a></li>
+                                 <li><a href="pra10.html">Sri Ramachandra university</a></li>
+
+</div>
+              
+            </div>
+            <div class="items">
+              <div class="img img1"><img src="https://th.bing.com/th/id/OIP.QXVejEhmv0QKKonhD2DS1AAAAA?w=168&h=116&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Andhra Pradesh</div>
+              <div class="price"><li><a href="pra11.html">Andhra University</a></li>
+                                 <li><a href="pra12.html">KL university</a></li>
+                                 <li><a href="pra13.html">MB university</a></li>
+                                 <li><a href="pra14.html">JNTUA College Of Engineering</a></li>
+                                 <li><a href="pra15.html">JNTUK College Of Engineering</a></li>
+                                 <li><a href="pra16.html">Gitam University</a></li>
+                                 <li><a href="pra17.html">Dravidian university</a></li>
+                                 <li><a href="pra18.html">SV university</a></li>
+                                 <li><a href="pra19.html">Vikrama Simhapuri University</a></li>
+                                 <li><a href="pra20.html">VIT AP University</a></li>
+                                 
+</div>
+
+              </div>
+<div class="items">
+              <div class="img img1"><img src="https://tse1.mm.bing.net/th?&id=OVP.oNwU1AD2aot8aUk9K6l7uAHgFo&w=201&h=113&c=7&pid=2.1&rs=1" alt=""></div>
+              <div class="name">Karnataka</div>
+              <div class="price"><li><a href="pra21.html">Don Bosco Institute Of Technology</a></li>
+                                 <li><a href="pra22.html">VT university</a></li>
+                                 <li><a href="pra23.html">New Horizon College of Engineering</a></li>
+                                 <li><a href="pra24.html">Manipal university</a></li>
+                                 <li> <a href="pra25.html">NIT Surathkal</a></li>
+                                 <li> <a href="pra26.html">Vemana University</a></li>
+                                 <li> <a href="pra27.html">PES University</a></li>
+                                 <li> <a href="pra28.html">NIE Mysore</a></li>
+                                 <li> <a href="pra29.html">IIIT Banglore</a> </li>
+                                 <li> <a href="pra30.html">Presidency University</a></li>
+                                 
+</div>
+
+   </div>
+<div class="items">
+<div class="img img1"><img src="https://tse1.mm.bing.net/th?&id=OVP.mK-qo5PjBr6X_SuogbTkswHgFo&w=271&h=180&c=7&pid=2.1&rs=1" alt=""></div>
+              <div class="name">Telangana Universities</div>
+              <div class="price"><li><a href="pra31.html">Indian Institute of Hyderabad</a></li>
+                                 <li><a href="pra32.htmml">NIT warangal</a></li>
+                                 <li><a href="pra33.html">Osmaina University</a></li>
+                                 <li><a href="pra34.html">JNTUH University</a></li>
+                                 <li><a href="pra35.html">University of Hyderabad</a></li>
+                                 <li><a href="pra36.html">Kakathiya University</a></li>
+                                 <li><a href="pra37.html">Mallareddy university</a></li>
+                                 <li><a href="pra38.html">Anurag University</a></li>
+                                 <li><a href="pra39.html">SR univerity</a></li>
+                                 <li><a href="pra40.html">Woxsen university</a></div></li>
+</div>
+<div class="items">
+<div class="img img1"><img src="https://tse1.mm.bing.net/th?&id=OVP.mK-qo5PjBr6X_SuogbTkswHgFo&w=271&h=180&c=7&pid=2.1&rs=1" alt=""></div>
+              <div class="name">Telangana Universities</div>
+              <div class="price"><li><a href="pra31.html">Indian Institute of Hyderabad</a></li>
+                                 <li><a href="pra32.htmml">NIT warangal</a></li>
+                                 <li><a href="pra33.html">Osmaina University</a></li>
+                                 <li><a href="pra34.html">JNTUH University</a></li>
+                                 <li><a href="pra35.html">University of Hyderabad</a></li>
+                                 <li><a href="pra36.html">Kakathiya University</a></li>
+                                 <li><a href="pra37.html">Mallareddy university</a></li>
+                                 <li><a href="pra38.html">Anurag University</a></li>
+                                 <li><a href="pra39.html">SR univerity</a></li>
+                                 <li><a href="pra40.html">Woxsen university</a></div></li>
+</div>
+<div class="items">
+<div class="img img1"><img src="https://th.bing.com/th/id/OIP.Fq8VFBBUebSHDUlEMEu5NwHaEK?w=326&h=183&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""></div>
+              <div class="name">Kerala Universities</div>
+              <div class="price"><li><a href="pra.html">Central university of kerala</a></li>
+                                 <li><a href="pra41.html">Cochin university</a></li>
+                                 <li><a href="pra42.html">Kannur university</a></li>
+                                 <li><a href="pra43.html">university of calicut</a></li>
+                                 <li><a href="pra44.html">Mahatma Gandhi University</a></li>
+                                 <li><a href="pra45.html">Kerala agricultural university</a></li>
+                                 <li><a href="pra46.html">APJ Abdul Kalam Technological University </a></li>
+                                 <li><a href="pra47.html">TKM College Of Engineering</a></li>
+                                 <li><a href="pra48.html">IIIT Kottayam</a></li>
+                                 <li><a href="pra49.html">NIT Calicut</a></div></li>
+</div>
+              </div>  
+
+    </section>
+    <footer>
+      <div id="footer" class="footer0">
+        <h1>EDUCATION 4 U</h1>
+      </div>
+      <div class="footer1 ">
+        Connect with us at<div class="social-media">
+          <a href="#">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+          <a href="#">
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+          <a href="#">
+            <ion-icon name="logo-youtube"></ion-icon>
+          </a>
+          <a href="#">
+            <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+          <a href="#">
+            <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+        </div>
+      </div>
+      
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+    <script src="ranjith.js"></script>
+  
+  </body>
+  
+  </html>
